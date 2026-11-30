@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#301728"><meta name="description" content="Catálogo de productos L'Bel y Ésika. Consulta por WhatsApp y conoce cómo ser consultora.">
+<meta property="og:title" content="L'Bel y Ésika | Productos y consultoría"><meta property="og:description" content="Explora el catálogo y pregunta por WhatsApp."><title>L'Bel y Ésika | Catálogo personal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#51223e;--plum:#301728;--pink:#e5b4c8;--rose:#f9eef3;--cream:#fffaf8;--gold:#b78b60;--ink:#241d22;--muted:#746a70;--line:#eadde3;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 "DM Sans",Arial,sans-serif}a{color:inherit}.wrap{width:min(1140px,calc(100% - 38px));margin:auto}
+.top{background:#1c1118;color:#f5e8ee;text-align:center;padding:8px 12px;font-size:.84rem;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:10;background:rgba(255,250,248,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:700 1.65rem "Playfair Display",Georgia,serif;color:var(--wine);text-decoration:none}.brand small{display:block;font:600 .66rem "DM Sans",Arial,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:-3px}
+nav{display:flex;align-items:center;gap:25px}nav a{text-decoration:none;font-weight:600;font-size:.93rem}nav a:hover{color:var(--wine)}
+.btn{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:12px 20px;border-radius:999px;background:var(--wine);color:white;text-decoration:none;font-weight:700;border:0;cursor:pointer}.btn:hover{background:#6a2b51}.btn.light{background:white;color:var(--wine)}.btn.ghost{border:1px solid rgba(255,255,255,.6);background:transparent;color:white}
+.hero{min-height:560px;display:flex;align-items:center;color:white;background:linear-gradient(100deg,rgba(31,14,25,.94),rgba(49,23,40,.78) 53%,rgba(49,23,40,.32)),url("https://lovehousemx.com/cdn/shop/files/MISSB_2048x.jpg?v=1729900603") center 42%/cover}
+.hero-copy{max-width:630px;padding:82px 0}.eyebrow{color:#e7bf98;text-transform:uppercase;letter-spacing:.19em;font-size:.76rem;font-weight:700}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0}h1{font-size:clamp(2.8rem,6vw,5.1rem);font-weight:600;margin:14px 0 16px}h2{font-size:clamp(2rem,4vw,3.15rem);color:var(--plum);margin:10px 0 14px}h3{font-size:1.45rem;color:var(--plum)}
+.hero p{font-size:1.12rem;max-width:530px;color:#f5e8ee;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.summary{display:flex;gap:25px;flex-wrap:wrap;margin-top:25px;color:#f1dce6;font-size:.9rem}.summary b{color:white;font-size:1.05rem}
+section{padding:78px 0}.head{max-width:690px;text-align:center;margin:0 auto 38px}.head p{color:var(--muted);margin:0}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.gallery figure{margin:0;background:#f1e4e9;border:1px solid var(--line);border-radius:18px;overflow:hidden}.gallery img{display:block;width:100%;height:220px;object-fit:cover;background:#f1e4e9}.gallery figcaption{padding:11px 14px;font-size:.91rem;font-weight:700;color:var(--wine)}
+.products{background:#f7eef2}.tools{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:0 0 22px}.tools input{flex:1;min-width:220px;border:1px solid #d9c6cf;background:white;border-radius:12px;padding:13px 15px;font:inherit}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{border:1px solid #d8c4ce;background:white;color:var(--wine);border-radius:999px;padding:10px 14px;font:600 .88rem "DM Sans",Arial,sans-serif;cursor:pointer}.filter.active{background:var(--wine);border-color:var(--wine);color:white}
+.count{font-weight:700;color:var(--wine);margin:14px 0}.catalog{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.item{background:white;border:1px solid var(--line);border-radius:15px;padding:17px;display:flex;flex-direction:column;gap:11px;min-height:170px}.item-top{display:flex;justify-content:space-between;gap:12px}.item h3{font:700 1rem/1.35 "DM Sans",Arial,sans-serif;margin:0;color:var(--plum)}.badge{align-self:flex-start;white-space:nowrap;border-radius:999px;background:var(--rose);color:#743d5c;font-size:.78rem;font-weight:700;padding:5px 9px}.item .btn{margin-top:auto;width:100%;min-height:42px;padding:9px 13px;font-size:.9rem}.empty{text-align:center;padding:30px;color:var(--muted);display:none}
+.join{background:var(--plum);color:white}.join-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.join h2{color:white}.join p{color:#e9dce3}.join ul{list-style:none;padding:0;display:grid;gap:9px;color:#f0e5eb}.join li:before{content:"✓";color:#efc79f;margin-right:10px;font-weight:700}.panel{background:var(--cream);color:var(--ink);border-radius:22px;padding:28px}.panel p{color:var(--muted)}.panel .btn{width:100%}
+.faq{background:var(--cream)}.faq-list{max-width:800px;margin:auto;display:grid;gap:10px}details{padding:17px 20px;border:1px solid var(--line);border-radius:14px;background:white}summary{font-weight:700;color:var(--plum);cursor:pointer}details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#1c1118;color:#d9c9d1;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:22px;align-items:center;flex-wrap:wrap}.foot .brand{color:white}.foot p{font-size:.86rem;margin:4px 0}.foot a.contact{color:#f3d6e3;font-weight:700}.whatsapp{position:fixed;right:18px;bottom:18px;background:#20b95a;color:white;text-decoration:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:800;box-shadow:0 8px 24px #134d2c55;z-index:20}
+.note{font-size:.86rem;color:var(--muted);text-align:center;margin:22px auto 0;max-width:850px}
+@media(max-width:850px){.gallery{grid-template-columns:repeat(3,1fr)}.catalog{grid-template-columns:repeat(2,1fr)}.join-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.wrap{width:calc(100% - 28px)}.nav{min-height:66px}nav{gap:0}nav a:not(.btn){display:none}nav .btn{padding:10px 14px;font-size:.86rem}.brand{font-size:1.4rem}.hero{min-height:545px;background-position:58% center}.hero-copy{padding:68px 0}.hero p{font-size:1rem}.summary{gap:10px 18px}section{padding:62px 0}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}.gallery img{height:175px}.tools{align-items:stretch}.filters{width:100%}.filter{flex:1}.catalog{grid-template-columns:1fr}.item{min-height:150px}.foot{align-items:flex-start;flex-direction:column}.whatsapp{width:54px;height:54px;right:13px;bottom:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.item{padding:0;overflow:hidden;gap:0}
+.product-photo{height:230px;display:grid;place-items:center;background:#fff;border-bottom:1px solid var(--line);overflow:hidden;position:relative}
+.product-photo img{width:100%;height:100%;min-height:0;object-fit:contain;display:block;padding:10px;grid-area:1/1}
+.product-photo .photo-fallback{grid-area:1/1;padding:20px;text-align:center;color:var(--wine);font-size:.88rem}
+.item-content{padding:17px;display:flex;flex-direction:column;gap:12px;flex:1}
+.photo-reference{margin:0;color:var(--muted);font-size:.83rem}
+[id]{scroll-margin-top:84px}
+@media(max-width:620px){.product-photo{height:250px}}
+.item[hidden], .photo-fallback[hidden]{display:none}</style></head><body>
+<div class="top">Catálogo personalizado · Consulta existencia y precio por WhatsApp</div>
+<header><div class="wrap nav"><a class="brand" href="#inicio">L'Bel <small>Belleza y consultoría</small></a><nav aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#consultoras">Ser consultora</a><a class="btn" href="https://wa.me/525559512679?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20cat%C3%A1logo%20de%20productos." target="_blank" rel="noopener">WhatsApp</a></nav></div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-copy"><div class="eyebrow">L'Bel · Ésika</div><h1>Tu próximo favorito te está esperando.</h1><p>Explora esta selección de fragancias, cuidado facial y maquillaje. Pregunta por cualquier artículo y confirma su disponibilidad y precio vigente.</p><div class="actions"><a class="btn light" href="#catalogo">Ver artículos</a><a class="btn ghost" href="https://wa.me/525559512679?text=Hola%2C%20quiero%20consultar%20qu%C3%A9%20productos%20tienen%20disponibles." target="_blank" rel="noopener">Consultar por WhatsApp</a></div><div class="summary"><span><b>56</b> artículos</span><span><b>80</b> piezas indicadas</span><span>Atención directa</span></div></div></div></section>
+<section class="products" id="catalogo"><div class="wrap"><div class="head"><div class="eyebrow">Catálogo</div><h2>Encuentra tu artículo</h2><p>Busca por nombre o categoría. Las fichas marcadas «Foto de referencia» muestran una presentación o un tono por confirmar.</p></div><div class="tools"><input id="search" type="search" placeholder="Buscar producto…" aria-label="Buscar productos"><div class="filters" role="group" aria-label="Filtrar por categoría"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Perfumería">Perfumería</button><button class="filter" data-filter="Cuidado facial y corporal">Cuidado y piel</button><button class="filter" data-filter="Maquillaje">Maquillaje</button></div></div><p id="count" class="count"></p><div id="catalog" class="catalog"></div><div id="empty" class="empty">No encontramos artículos con ese nombre.</div></div></section>
+<section class="join" id="consultoras"><div class="wrap join-grid"><div><div class="eyebrow">Crece a tu ritmo</div><h2>¿Te interesa ser consultora?</h2><p>Pregunta cómo iniciar, qué necesitas y cuáles son las condiciones vigentes. Te compartiremos la información directamente, sin compromiso.</p><ul><li>Conoce los pasos para comenzar</li><li>Resuelve tus dudas antes de decidir</li><li>Recibe atención personalizada por WhatsApp</li></ul></div><aside class="panel"><h3>Hablemos de tu próxima etapa</h3><p>Escríbenos “Me interesa ser consultora” para recibir información sobre el proceso.</p><a class="btn" href="https://wa.me/525559512679?text=Hola%2C%20me%20interesa%20ser%20consultora%20L%E2%80%99Bel.%20%C2%BFMe%20cuentan%20c%C3%B3mo%20empezar%3F" target="_blank" rel="noopener">Quiero ser consultora</a></aside></div></section>
+<section class="faq"><div class="wrap"><div class="head"><div class="eyebrow">Atención directa</div><h2>Preguntas frecuentes</h2></div><div class="faq-list"><details><summary>¿Las cantidades son existencias confirmadas?</summary><p>Son las cantidades que aparecen en la lista compartida. Confirma la existencia actual por WhatsApp antes de hacer tu pedido.</p></details><details><summary>¿Dónde consulto el precio?</summary><p>Los precios pueden cambiar por catálogo o promoción. Pregunta por el artículo y te confirmamos el precio vigente.</p></details><details><summary>¿Cómo pregunto por un producto?</summary><p>Usa el botón “Preguntar” en el artículo: abrirá WhatsApp con el nombre listo para enviar.</p></details></div></div></section>
+</main><footer><div class="wrap foot"><div><a class="brand" href="#inicio">L'Bel</a><p>Atención personalizada · L'Bel y Ésika</p></div><div><p>Contacto</p><a class="contact" href="https://wa.me/525559512679" target="_blank" rel="noopener">WhatsApp 55 5951 2679</a></div><p>Marcas y artículos pertenecen a sus titulares. Página de contacto independiente.</p></div></footer>
+<a class="whatsapp" href="https://wa.me/525559512679?text=Hola%2C%20tengo%20una%20consulta%20sobre%20un%20producto." target="_blank" rel="noopener" aria-label="Abrir WhatsApp">WA</a>
+<script>
+
+const products = [
+  {
+    "name": "Spa colección té verde",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpperuqa.vtexassets.com/arquivos/ids/2277243-800-800?aspect=true&height=800&v=638549580993430000&width=800",
+      "page": "https://uatlbel.tiendabelcorp.com.pe/set-spa-te-verde-crema-colonia/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Miss L'Bel perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://lovehousemx.com/cdn/shop/files/MISSB_2048x.jpg?v=1729900603",
+      "page": "https://lovehousemx.com/products/perfume-para-mujer-miss-de-lbel",
+      "reference": false
+    }
+  },
+  {
+    "name": "Bleu Fem",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://http2.mlstatic.com/D_Q_NP_2X_838093-MLA96990154014_112025-E.webp",
+      "page": "https://listado.mercadolibre.com.mx/perfumes-l-bel",
+      "reference": false
+    }
+  },
+  {
+    "name": "Agua micelar",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1036665/200086107--1-.jpg?v=638923369156930000",
+      "page": "https://lbel.tiendabelcorp.com.mx/essential-agua-micelar-limpiadora-y-tonica-180-ml/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Agua micelar antiedad",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/130545692_1/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/130545691/Essential-Agua-Micelar-Efecto-Antiedad-180ml_123/130545692",
+      "reference": false
+    }
+  },
+  {
+    "name": "Impredecible Ésika perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://media.vogue.mx/photos/609c33ddcf3c4e42c8bf6d9b/master/w_2732%2Cc_limit/perfume-impredecible-by-esika.jpg",
+      "page": "https://www.vogue.mx/belleza/articulo/esika-lanza-perfumes-exclusivos-con-tecnologia-essentech-que-duran-varias-horas",
+      "reference": false
+    }
+  },
+  {
+    "name": "Crema Rose d'Amélie",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://i.ebayimg.com/images/g/plAAAOSwQYJiOZo9/s-l1200.png",
+      "page": "https://www.ebay.com/itm/175210501514",
+      "reference": false
+    }
+  },
+  {
+    "name": "Mithyka perfume mujer",
+    "quantity": 3,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1110385/200086399_mithyka_galeria1.png?v=639106560212370000",
+      "page": "https://lbel.tiendabelcorp.com.mx/mithyka-perfume-de-mujer-larga-duracion-50-ml/p",
+      "reference": false
+    }
+  },
+  {
+    "name": "Mithyka Liberté mujer",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/5255/PMP20000676012/full_image-1.jpeg",
+      "page": "https://simple.ripley.com.pe/mithyka-liberte-perfume-de-mujer-pmp20000676012",
+      "reference": false
+    }
+  },
+  {
+    "name": "Ácido hialurónico 3%",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://lbelmy.store/cdn/shop/products/lbel-hyaluronic-complex-3-acido-hialuronico-arrugas.jpg?v=1762801045",
+      "page": "https://lbelmy.store/en/products/lbel-concentre-total-hyaluronic",
+      "reference": true
+    }
+  },
+  {
+    "name": "Bleu Intense hombre",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://tiendaroman.com/cdn/shop/files/F2A1F5C1-3B36-4B48-9BA8-1399B9CFF2FD.jpg?v=1749527527",
+      "page": "https://tiendaroman.com/products/bleu-intense-100-ml-parfum-lbel",
+      "reference": false
+    }
+  },
+  {
+    "name": "Brilla Ésika perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://http2.mlstatic.com/D_NQ_NP_993138-MLM75844360522_042024-O.webp",
+      "page": "https://www.mercadolibre.com.mx/brilla-eau-de-parfum-de-mujer-45-ml-esika-lbel/up/MLMU971673818",
+      "reference": false
+    }
+  },
+  {
+    "name": "You Ésika",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://i5.walmartimages.com/asr/3d59360a-abd4-4f1d-9475-f9d6c68ded2c.a89841fbda43d1e4928ebae7ca7a64fd.png",
+      "page": "https://www.bodegaaurrera.com.mx/ip/perfumes-y-lociones/perfume-you-unisex-esika-90-ml-frutal-citrico-y-fresco/00981333186152",
+      "reference": false
+    }
+  },
+  {
+    "name": "Magnolia d'Amélie perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://siemprelinda.com.ec/cdn/shop/products/200106349_Magnolia_de_Amelie_galeria1.jpg?v=1676234037",
+      "page": "https://siemprelinda.com.ec/products/fragancia-magnolia-d-amelie",
+      "reference": false
+    }
+  },
+  {
+    "name": "Crema de manos Impredecible",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1102567/200119918-producto.jpg?v=639064428179500000",
+      "page": "https://esika.tiendabelcorp.com.mx/impredecible-crema-nutritiva-para-manos-75-g/p",
+      "reference": false
+    }
+  },
+  {
+    "name": "Satin Nude perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://lbelmy.store/cdn/shop/files/L_bel-USA-Satin-Nude-L_BEL-4606769.jpg?v=1704509733",
+      "page": "https://lbelmy.store/en/products/lbel-usa-satin-nude",
+      "reference": false
+    }
+  },
+  {
+    "name": "Crema de manos Mon L'Bel",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://lbelchile.vtexassets.com/arquivos/ids/508899/200121598_mon_cp_galeria1.jpg?v=639051228120230000",
+      "page": "https://lbel.tiendabelcorp.cl/cuidado-personal/cuidado-del-cuerpo/cremas-corporales/c",
+      "reference": true
+    }
+  },
+  {
+    "name": "Concentré Total 10",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://www.awapaz.com/web/image/product.template/13870/image_1024?unique=22c8f6b",
+      "page": "https://www.awapaz.com/shop/l-bel-concentre-total-10-crema-hidratante-50-g-13870",
+      "reference": false
+    }
+  },
+  {
+    "name": "Vibranza Ésika perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/116360765_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/116360762/Esika-Vibranza-Perfume-45-ml/116360765",
+      "reference": false
+    }
+  },
+  {
+    "name": "Concentré Total ojos",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://http2.mlstatic.com/D_NQ_NP_660739-MLM90172405176_082025-O.webp",
+      "page": "https://www.mercadolibre.com.mx/concentre-total-yeux-concentrado-global-ojos-crema-gel-lbel/up/MLMU421206893",
+      "reference": false
+    }
+  },
+  {
+    "name": "Nocturne sérum",
+    "quantity": 2,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://i.ebayimg.com/images/g/hQEAAOSwDGhghxhg/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/154429626878",
+      "reference": false
+    }
+  },
+  {
+    "name": "Óleo vitamina C Ésika",
+    "quantity": 2,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://simple.ripley.com.pe/product/_next/image?q=100&url=https%3A%2F%2Frimage.ripley.com.pe%2Fhome.ripley%2FAttachment%2FMKP%2F4374%2FPMP20000707259%2Ffull_image-1.jpeg&w=3840",
+      "page": "https://simple.ripley.com.pe/oleo-facial-esika-vitamina-c-triple-accion-max-pmp20000707259",
+      "reference": false
+    }
+  },
+  {
+    "name": "Lumin Age",
+    "quantity": 3,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpcolombia.vtexassets.com/arquivos/ids/1106845-800-800?aspect=true&height=800&v=639088350129900000&width=800",
+      "page": "https://lbel.tiendabelcorp.com.co/lumi-age-am-antiedad-upg/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Lumin Age suero",
+    "quantity": 3,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1051606/200118717_SueroLumiAge_galeria1.jpg?v=638967354134200000",
+      "page": "https://lbel.tiendabelcorp.com.mx/serum-lumi-age-am/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Mon L'Bel perfume",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://www.belcorp.com/assets/uploads/2016/12/Artboard-44-copy-14%402x-100.jpg",
+      "page": "https://www.belcorp.com/nuestras-marcas/",
+      "reference": false
+    }
+  },
+  {
+    "name": "Pure Boom",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://i.ebayimg.com/images/g/5EYAAOSwle9l0MSK/s-l1200.jpg",
+      "page": "https://www.ebay.com/itm/156067735160",
+      "reference": true
+    }
+  },
+  {
+    "name": "Bleu Aqua",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1104043-800-800?aspect=true&height=800&v=639076464121400000&width=800",
+      "page": "https://lbel.tiendabelcorp.com.mx/perfume-bleu-acqua-100/p",
+      "reference": false
+    }
+  },
+  {
+    "name": "Fleur perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://aromatica.cr/cdn/shop/files/Fleur-Aromatica-CR-459720694.jpg?v=1764975001&width=1946",
+      "page": "https://aromatica.cr/products/fleur",
+      "reference": false
+    }
+  },
+  {
+    "name": "Desmaquillante bifase",
+    "quantity": 3,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://lbelmexico.vtexassets.com/arquivos/ids/1038402/200117566_1200.jpg?v=638923397346500000",
+      "page": "https://lbel.tiendabelcorp.com.mx/cuidado-de-la-piel/lineas/essential/c",
+      "reference": false
+    }
+  },
+  {
+    "name": "Espuma limpiadora suave",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/139661181_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/139661180/Essential-Limpiador-Facial-Suave-100ml_123/139661181",
+      "reference": false
+    }
+  },
+  {
+    "name": "Ácido hialurónico 15%",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://http2.mlstatic.com/D_Q_NP_612889-MLA81798590575_012025-O.webp",
+      "page": "https://www.mercadolibre.com.mx/lbel-suero-facial-con-15-acido-hialuronico-reduce-arrugas-uso-dia-y-noche/p/MLM45326645",
+      "reference": false
+    }
+  },
+  {
+    "name": "Colonia refrescante",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1075122/200105000_Brises_vie_aqua_galeria1.jpg?v=639063512194400000",
+      "page": "https://lbel.tiendabelcorp.com.mx/brises-de-vie-aqua-fragancia-fresca-100-ml/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Bloqueador solar",
+    "quantity": 6,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1004645/200086628_Defense_Total_ryc_galeria1.jpg?v=638882218450330000",
+      "page": "https://lbel.tiendabelcorp.com.mx/defense-total-protector-solar-para-rostro-y-cuerpo-edl-80-ml/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Kit de cejas",
+    "quantity": 2,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/142814467_03/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/142814466/Estuche-Perfeccionador-de-Cejas-y-Ojos-4.4-g-LBEL/142814467",
+      "reference": true
+    }
+  },
+  {
+    "name": "Rímel Volumen Supremo",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://belcorpcolombia.vtexassets.com/arquivos/ids/1108768/200118921_supreme_volume_galeria1.jpg?v=639102337220230000",
+      "page": "https://lbel.tiendabelcorp.com.co/mascara-de-pesta%2525C3%2525B1as-efecto-volumen-extremo-supreme-volume/p",
+      "reference": false
+    }
+  },
+  {
+    "name": "Labial Infini Absolu Rose Tulip",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/4532/PMP20001344344/full_image-1.jpeg",
+      "page": "https://simple.ripley.com.pe/labial-liquido-tulip-rose-infini-absolu-no-transfer-acido-hialuronico-pmp20001344344",
+      "reference": false
+    }
+  },
+  {
+    "name": "Color Fix 36h Rosa Soñadora",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://www.faroshop.co/cdn/shop/products/LabialesESIKA_7_1024x1024.png?v=1690836733",
+      "page": "https://www.faroshop.co/products/labial-duo-tattoo",
+      "reference": false
+    }
+  },
+  {
+    "name": "Labial Infini Absolu color Pétalo de Rosa",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://i.ebayimg.com/images/g/RcgAAOSwBRVh6Y-S/s-l400.jpg",
+      "page": "https://www.ebay.com/itm/176499032181",
+      "reference": true
+    }
+  },
+  {
+    "name": "Labial 38 horas rosa nude",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://http2.mlstatic.com/D_Q_NP_2X_857424-MLA92819544576_092025-E.webp",
+      "page": "https://listado.mercadolibre.com.mx/l-bel-forever-dual",
+      "reference": true
+    }
+  },
+  {
+    "name": "Belle Rose",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1060027-800-800?aspect=true&height=800&v=639016051906470000&width=800",
+      "page": "https://lbel.tiendabelcorp.com.mx/rouge-lintense-labial-en-barra/p/200106030",
+      "reference": true
+    }
+  },
+  {
+    "name": "Rojo Chic",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1060039-800-800?aspect=true&height=800&v=639016052122300000&width=800",
+      "page": "https://lbel.tiendabelcorp.com.mx/rouge-lintense-labial-en-barra/p/200106034",
+      "reference": true
+    }
+  },
+  {
+    "name": "Labial Forever Blush Forever",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://i.pinimg.com/736x/a0/bf/ac/a0bfac7fb040b9e4eb1ee3aeba7a5963.jpg",
+      "page": "https://ar.pinterest.com/pin/121667627428388630/",
+      "reference": true
+    }
+  },
+  {
+    "name": "Pink Rose",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/147107425_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/147107424/Labial-Barra-Mate-FOREVER-MATTE-24H-L%E2%80%99bel-pink-rose/147107425",
+      "reference": false
+    }
+  },
+  {
+    "name": "Berry",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://media.falabella.com/falabellaPE/147107680_01/w%3D800%2Ch%3D800%2Cfit%3Dpad",
+      "page": "https://www.falabella.com.pe/falabella-pe/product/147107679/Labial-Barra-Mate-FOREVER-MATTE-24H-L%E2%80%99bel-berry/147107680",
+      "reference": false
+    }
+  },
+  {
+    "name": "L'Bel Concentré firmeza",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/1052927/2024_SueroFirmeza_Galeria_1.jpg?v=638983434138500000",
+      "page": "https://lbel.tiendabelcorp.com.mx/concentre-suero-firmeza/p",
+      "reference": false
+    }
+  },
+  {
+    "name": "L'Bel Especialidad suero",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://dibenisa.com/cdn/shop/files/specialiste-dark-spot-lbel-usa-serum-antimanchas-niacinamida.jpg?v=1778943285&width=480",
+      "page": "https://dibenisa.com/products/specialiste-dark-spot",
+      "reference": true
+    }
+  },
+  {
+    "name": "L'Bel Especialidad concentrado",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://belcorpcolombia.vtexassets.com/arquivos/ids/1102799/200116629_Specialiste_claim.jpg?v=639068808138130000",
+      "page": "https://lbel.tiendabelcorp.com.co/crema-antimanchas-specialiste-pm/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Limpiadora Nocturne",
+    "quantity": 2,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://www.awapaz.com/web/image/product.product/13277/image_1024/Gel%20Limpiador%20Facial%20Nocturne%20L%E2%80%99bel?unique=838e0b6",
+      "page": "https://www.awapaz.com/shop/gel-limpiador-facial-nocturne-lbel-13278",
+      "reference": false
+    }
+  },
+  {
+    "name": "Labial Color Fix 24 horas nude",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://belcorpmexico.vtexassets.com/arquivos/ids/875685-800-800?aspect=true&height=800&v=638074062157830000&width=800",
+      "page": "https://esika.tiendabelcorp.com.mx/set-labiales-nude-colorfix-liquid-tattoo/p",
+      "reference": true
+    }
+  },
+  {
+    "name": "Labial Studio Look Burn Nude",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://dojiw2m9tvv09.cloudfront.net/111227/product/X_labial-en-barra-burn-nude-cyzone-photoroom9037.png?99=&t=1777045629",
+      "page": "https://www.tiendabosmat.com/product/labial-en-barra-cyzone",
+      "reference": false
+    }
+  },
+  {
+    "name": "Rose d'Amélie perfume",
+    "quantity": 2,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://ofertalow.cl/post_images/352/1721879611.jpg",
+      "page": "https://ofertalow.cl/list/detail/perfume-mujer-rose-damelie-lbel-45ml-spray",
+      "reference": false
+    }
+  },
+  {
+    "name": "Sérum antiedad",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://lovehousemx.com/cdn/shop/files/SPECIALISTEHYDRACOOLCOMPLEXPROADAPTA_1200x1200.jpg?v=1725488140",
+      "page": "https://lovehousemx.com/products/serum-facial-antiedad-hydra-cool-complex-pro-adapt?srsltid=AfmBOooqjtmDcXeZMr1dq6EdW7jWhQAQyeVCFkxUMm7K9JEQlvEQXgWC",
+      "reference": true
+    }
+  },
+  {
+    "name": "L'Éclat perfume",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://resources.claroshop.com/medios-plazavip/mkt/614a0f420fdbe_leclat2jpg.jpg",
+      "page": "https://www.claroshop.com/producto/14452256/perfume-de-mujer-l-eclat-50ml-de-l-bel",
+      "reference": false
+    }
+  },
+  {
+    "name": "Concentré Total 3% sérum",
+    "quantity": 1,
+    "category": "Cuidado facial y corporal",
+    "photo": {
+      "src": "https://lbelmy.store/cdn/shop/products/lbel-hyaluronic-complex-3-acido-hialuronico-arrugas.jpg?v=1762801045",
+      "page": "https://lbelmy.store/en/products/lbel-concentre-total-hyaluronic",
+      "reference": false
+    }
+  },
+  {
+    "name": "Bleu Night",
+    "quantity": 1,
+    "category": "Perfumería",
+    "photo": {
+      "src": "https://aromatica.cr/cdn/shop/files/Parfum-Bleu-Night-Aromatica-CR-459676957.jpg?v=1764860179&width=1946",
+      "page": "https://aromatica.cr/products/parfum-bleu-night",
+      "reference": false
+    }
+  },
+  {
+    "name": "Labial Rouge Intense color Vino Intenso",
+    "quantity": 1,
+    "category": "Maquillaje",
+    "photo": {
+      "src": "https://i.ebayimg.com/images/g/OIQAAOSwqsJjv98F/s-l1200.png",
+      "page": "https://www.ebay.com/itm/176526039036",
+      "reference": false
+    }
+  }
+];
+const catalog = document.querySelector("#catalog");
+const search = document.querySelector("#search");
+const count = document.querySelector("#count");
+const empty = document.querySelector("#empty");
+const filters = Array.from(document.querySelectorAll(".filter"));
+let active = "Todos";
+
+function searchText(value) {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+function createCard({name, quantity, photo}) {
+  const card = document.createElement("article");
+  card.className = "item";
+  card.innerHTML = '<div class="product-photo"><span class="photo-fallback" hidden>Foto no disponible</span><img loading="lazy" decoding="async" referrerpolicy="no-referrer"></div>' +
+    '<div class="item-content"><div class="item-top"><h3></h3><span class="badge"></span></div><p class="photo-reference" hidden>Foto de referencia</p><a class="btn" target="_blank" rel="noopener">Preguntar por WhatsApp</a></div>';
+  card.querySelector("h3").textContent = name;
+  card.querySelector(".badge").textContent = quantity + (quantity === 1 ? " pieza" : " piezas");
+  card.querySelector(".photo-reference").hidden = !photo.reference;
+  const img = card.querySelector("img");
+  img.alt = (photo.reference ? "Foto de referencia para " : "Foto de ") + name;
+  img.addEventListener("error", () => {
+    img.style.display = "none";
+    const fallback = card.querySelector(".photo-fallback");
+    fallback.hidden = false;
+    if (photo.page) {
+      const source = document.createElement("a");
+      source.href = photo.page;
+      source.target = "_blank";
+      source.rel = "noopener";
+      source.textContent = "Ver foto en su página de origen";
+      fallback.replaceChildren(source);
+    }
+  }, {once:true});
+  img.src = photo.src;
+  const message = "Hola, me interesa " + name + ". ¿Me confirmas disponibilidad y precio?";
+  card.querySelector(".btn").href = "https://wa.me/525559512679?text=" + encodeURIComponent(message);
+  return card;
+}
+
+const cards = products.map(createCard);
+catalog.replaceChildren(...cards);
+count.setAttribute("aria-live", "polite");
+
+function filterCatalog() {
+  const query = searchText(search.value.trim());
+  let visible = 0;
+  products.forEach(({name, category}, index) => {
+    const show = (active === "Todos" || active === category) && searchText(name).includes(query);
+    cards[index].hidden = !show;
+    if (show) visible++;
+  });
+  count.textContent = visible + " de " + products.length + " artículos";
+  empty.style.display = visible ? "none" : "block";
+}
+search.addEventListener("input", filterCatalog);
+filters.forEach(button => {
+  button.setAttribute("aria-pressed", String(button.dataset.filter === active));
+  button.addEventListener("click", () => {
+    active = button.dataset.filter;
+    filters.forEach(filter => {
+      const pressed = filter === button;
+      filter.classList.toggle("active", pressed);
+      filter.setAttribute("aria-pressed", String(pressed));
+    });
+    filterCatalog();
+  });
+});
+filterCatalog();
+
+</script></body></html>
