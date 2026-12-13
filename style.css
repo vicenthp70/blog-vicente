@@ -33,3 +33,25 @@
 .projects-note{color:var(--muted);font-size:14px;margin-top:10px}
 @media(max-width:900px){.project-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.projects{padding:65px 6%}.project-grid{grid-template-columns:1fr}.early-list li{grid-template-columns:1fr;gap:4px}.early-list em{white-space:normal}}
+
+/* Átomo animado en la portada: electrones orbitando el núcleo VH */
+.hero-art{perspective:900px}
+.art-center{z-index:3;animation:nucleus-pulse 5s ease-in-out infinite}
+.art-label,.art-caption{z-index:4}
+.ring{transform-origin:50% 50%;will-change:transform}
+.ring1{animation:orbit-precess-1 14s ease-in-out infinite alternate}
+.ring2{animation:orbit-precess-2 18s ease-in-out infinite alternate}
+.ring3{width:92%;height:34%;top:31%;left:4%;border-color:#a6c9e055;transform:rotate(8deg);animation:orbit-precess-3 11s ease-in-out infinite alternate}
+.electron{position:absolute;top:0;left:0;width:14px;height:14px;margin:-7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffffff,#d9ff65 45%,#7fae2e 100%);box-shadow:0 0 18px 4px #d9ff6599,0 0 42px 10px #d9ff6533;offset-path:ellipse(50% 50% at 50% 50%);offset-rotate:0deg;animation:electron-orbit 7s linear infinite;will-change:offset-distance}
+.electron2{width:11px;height:11px;margin:-5.5px;background:radial-gradient(circle at 35% 30%,#ffffff,#a6c9e0 45%,#4d7d99 100%);box-shadow:0 0 16px 4px #a6c9e088,0 0 38px 9px #a6c9e02e;animation-duration:10s;animation-direction:reverse}
+.electron3{width:9px;height:9px;margin:-4.5px;background:radial-gradient(circle at 35% 30%,#ffffff,#c3b6ff 45%,#6f5bb5 100%);box-shadow:0 0 14px 3px #c3b6ff88,0 0 32px 8px #c3b6ff2e;animation-duration:5.5s}
+.orb1{animation:orb-drift-1 9s ease-in-out infinite alternate}
+.orb2{animation:orb-drift-2 7s ease-in-out infinite alternate-reverse}
+@keyframes electron-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes orbit-precess-1{from{transform:rotate(-42deg)}to{transform:rotate(-34deg)}}
+@keyframes orbit-precess-2{from{transform:rotate(52deg)}to{transform:rotate(42deg)}}
+@keyframes orbit-precess-3{from{transform:rotate(3deg)}to{transform:rotate(13deg)}}
+@keyframes orb-drift-1{from{transform:translate(0,0) scale(1)}to{transform:translate(46px,-58px) scale(.82)}}
+@keyframes orb-drift-2{from{transform:translate(0,0) scale(1)}to{transform:translate(-58px,44px) scale(1.25)}}
+@keyframes nucleus-pulse{0%,100%{text-shadow:0 0 55px #c6ff5866}50%{text-shadow:0 0 85px #c6ff58aa}}
+@media(prefers-reduced-motion:reduce){.ring,.electron,.orb,.art-center{animation:none!important}}
