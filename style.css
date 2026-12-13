@@ -5,3 +5,5 @@
 .video-link:hover{color:var(--accent)}
 .video-embed{position:relative;width:100%;aspect-ratio:16/9;margin:24px 0;background:#000;border-radius:6px;overflow:hidden}
 .video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.cover-img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover-img{transform:scale(1.05)}.cover:before,.cover:after{display:none}.reader-cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin:20px 0 6px;display:block}
