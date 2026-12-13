@@ -54,3 +54,5 @@
 @keyframes orb-drift-2{from{transform:translate(0,0) scale(1)}to{transform:translate(-58px,44px) scale(1.25)}}
 @keyframes nucleus-pulse{0%,100%{text-shadow:0 0 55px #c6ff5866}50%{text-shadow:0 0 95px #c6ff58cc}}
 @media(prefers-reduced-motion:reduce){.ring,.electron,.orb,.art-center{animation:none!important}}
+
+.project-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:4px 0 18px}.project-links .text-link{margin-left:14px}
