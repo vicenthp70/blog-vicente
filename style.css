@@ -56,3 +56,14 @@
 @media(prefers-reduced-motion:reduce){.ring,.electron,.orb,.art-center{animation:none!important}}
 
 .project-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:4px 0 18px}.project-links .text-link{margin-left:14px}
+
+/* Casos de éxito */
+.case-grid{display:grid;grid-template-columns:1fr;gap:24px}
+.case-card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px;transition:border-color .25s}
+.case-card:hover{border-color:#576247}
+.case-card h3{font-size:26px;letter-spacing:-.8px;line-height:1.25;margin:0 0 18px}
+.case-row{margin:0 0 14px;font-size:15px}
+.case-row b{display:block;font-size:11px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:3px}
+.case-row span{color:var(--muted)}
+.case-card .project-tags{margin-top:20px}
+@media(max-width:650px){nav a[href='#casos']{display:none}}
